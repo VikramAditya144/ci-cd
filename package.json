@@ -1,5 +1,5 @@
 {
-  "name": "ci-cd",
+  "name": "nyaya-ai",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -11,7 +11,10 @@
   "dependencies": {
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "next": "15.4.6"
+    "next": "15.4.6",
+    "lucide-react": "^0.400.0",
+    "framer-motion": "^11.0.8",
+    "clsx": "^2.1.0"
   },
   "devDependencies": {
     "typescript": "^5",
